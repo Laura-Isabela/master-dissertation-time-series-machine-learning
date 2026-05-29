@@ -1,0 +1,38 @@
+LOCALLY LINEAR AUTOREGRESSION (LLAR) HYBRID SUMMARY
+==================================================
+Generated on: 2026-05-29 22:18:05
+
+--- Model Architecture ---
+Algorithm:      K-Nearest Neighbors (KNN)
+Lags (p):       12 months
+Neighbors (k):  5
+Weighting:      Distance-based (Inverse distance)
+Strategy:       Recursive multi-step forecasting
+Scaling:        None required (lags share natural target scale)
+
+--- Data Split ---
+Training Observations: 288
+Testing Observations:  25
+
+--- Performance Metrics (Original Scale) ---
+Test RMSE: 0.4511
+Test MAE:  0.4179
+Test MAPE: 7.19%
+Test MASE: 1.5163
+
+--- Statistical Diagnostics (Residual Analysis) ---
+Residual Mean:     -0.0000 (Expected ~0.0000)
+Residual Std Dev:  0.0000
+
+Lag   LB p-val   Autocorr?    ARCH p-val   ARCH?     
+-------------------------------------------------------
+12    0.5917     No           0.6768       No        
+24    0.6928     No           0.7656       No        
+36    0.9429     No           0.9309       No        
+48    0.9638     No           0.8576       No        
+
+--- Methodology Note ---
+LLAR is a non-parametric method that avoids global linear assumptions. 
+It reconstructs the forecast by identifying historical 'neighborhoods' 
+that match the current lag profile. The passing diagnostics confirm 
+that the residuals behave as white noise, indicating high model validity.

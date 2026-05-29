@@ -1,0 +1,28 @@
+VECM Empirical Results (Target: Unemployment)
+======================================================================
+SECTION 1: LONG-RUN RELATIONSHIPS (BETA)
+----------------------------------------------------------------------
+Variable             Coefficient     t-stat    
+Unemployment               1.0000
+GDP                       -0.0000
+ln_Inflation               9.3332
+Labour Cost Index         -0.1036
+
+SECTION 2: SHORT-RUN DYNAMICS & ERROR CORRECTION
+----------------------------------------------------------------------
+ECT-1 (Speed of Adj)     -0.2565 ***  [-3.77]
+ECT-2 (Speed of Adj)     -0.0331 ***  [-3.73]
+
+Short-Run Lagged Differences (Lag 1):
+D(Unemployment(-1))             0.1434      [1.49]
+D(GDP(-1))            -0.0197      [-1.48]
+D(ln_Inflation(-1))            -2.6901      [-0.47]
+D(Labour Cost Index(-1))            -0.0315      [-1.42]
+
+SECTION 3: DIAGNOSTIC TESTS
+----------------------------------------------------------------------
+Residual Autocorrelation (Q): 125.64 [p=0.0731]
+Residual Normality (JB):      353.37 [p=0.0000]
+ARCH Effect (Hetero):         0.95 [p=0.9999]
+======================================================================
+R-squared:                    0.9264

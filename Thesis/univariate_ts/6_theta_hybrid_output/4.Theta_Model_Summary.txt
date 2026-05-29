@@ -1,0 +1,60 @@
+HYBRID LOG-THETA-AR MODEL SUMMARY
+=================================
+
+--- Data Split ---
+Training Observations: 288
+Testing Observations:  25
+
+STAGE 1: LOG-THETA COMPONENTS
+                              ThetaModel Results                              
+==============================================================================
+Dep. Variable:      Unemployment_Rate   No. Observations:                  288
+Method:                       OLS/SES   Deseasonalized:                   True
+Date:                Fri, 29 May 2026   Deseas. Method:         Multiplicative
+Time:                        22:18:05   Period:                             12
+Sample:                    01-01-2000                                         
+                         - 12-01-2023                                         
+    Parameter Estimates     
+============================
+            Parameters      
+----------------------------
+b0    -0.0012118246162988026
+alpha     0.8391046621800453
+----------------------------
+
+STAGE 2: RESIDUAL AR(1) CORRECTION
+                            AutoReg Model Results                             
+==============================================================================
+Dep. Variable:      Unemployment_Rate   No. Observations:                  275
+Model:                     AutoReg(1)   Log Likelihood                 407.025
+Method:               Conditional MLE   S.D. of innovations              0.055
+Date:                Fri, 29 May 2026   AIC                           -808.050
+Time:                        22:18:05   BIC                           -797.210
+Sample:                    03-01-2001   HQIC                          -803.699
+                         - 12-01-2023                                         
+========================================================================================
+                           coef    std err          z      P>|z|      [0.025      0.975]
+----------------------------------------------------------------------------------------
+const                   -0.0012      0.003     -0.372      0.710      -0.008       0.005
+Unemployment_Rate.L1     0.0235      0.060      0.389      0.697      -0.095       0.142
+                                    Roots                                    
+=============================================================================
+                  Real          Imaginary           Modulus         Frequency
+-----------------------------------------------------------------------------
+AR.1           42.5754           +0.0000j           42.5754            0.0000
+-----------------------------------------------------------------------------
+
+--- Performance Metrics (Original Scale) ---
+Test RMSE: 0.4736
+Test MAE:  0.3777
+Test MAPE: 6.79%
+Test MASE: 1.3702
+
+--- Statistical Diagnostics (Residual Analysis) ---
+Ljung-Box Test (Lag 24): p = 0.2479
+Result: PASSED. No significant serial correlation remains in residuals.
+Meaning: The AR(1) layer successfully captured short-term dependencies.
+
+Engle ARCH Test (Lag 24): p = 0.2357
+Result: PASSED. No significant heteroscedasticity detected.
+Meaning: Log-transformation effectively stabilized the error variance.

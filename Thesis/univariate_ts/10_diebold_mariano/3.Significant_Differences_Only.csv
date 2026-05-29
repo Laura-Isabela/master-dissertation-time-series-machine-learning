@@ -1,0 +1,7 @@
+,HW_Add,HW_Mul,THETA,SETAR,LLAR,TBATS
+HW_Add,False,True,True,True,False,True
+HW_Mul,True,False,True,True,False,False
+THETA,True,True,False,True,False,False
+SETAR,True,True,True,False,False,True
+LLAR,False,False,False,False,False,False
+TBATS,True,False,False,True,False,False

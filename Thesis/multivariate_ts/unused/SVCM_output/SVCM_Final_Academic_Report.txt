@@ -1,0 +1,62 @@
+=====================================================================================
+               STRUCTURAL VECTOR ERROR CORRECTION MODEL (SVCM) SUMMARY               
+=====================================================================================
+
+SECTION 1: MODEL SELECTION & PERFORMANCE
+-------------------------------------------------------------------------------------
+Train period:             up to 2024-Q1 (exclusive)
+Test period:              2024-Q1 onward  (8 quarters)
+Log-Likelihood:           -61.13              
+R-squared (Unemployment): 0.9216              
+F-statistic:                                       32.81               
+F-test p-value:                                    3.3760e-28 ***
+
+  Metric        In-Sample (Train)   Out-of-Sample (Test)
+  -----------------------------------------------------
+  RMSE                     0.3964                 0.4013
+  MAE                      0.2838                 0.3092
+  MAPE%                    3.9699                 5.5595
+  MASE                     0.6337                 0.7067
+
+SECTION 2: LONG-RUN EQUILIBRIUM (BETA VECTORS)
+Variable                            Vector 1 (Beta) Vector 2 (Beta)
+-------------------------------------------------------------------------------------
+GDP                                          1.0000          0.0000
+ln_Inflation                                -0.0000          1.0000
+Labour Cost Index                           -0.6588         -0.0093
+Unemployment                                11.0948          0.0445
+
+SECTION 3: SPEED OF ADJUSTMENT (ALPHA COEFFICIENTS)
+Path (Error Correction)                 Estimate       t-stat      p-value
+-------------------------------------------------------------------------------------
+EC1 -> GDP                               -0.0431        -1.06       0.2913 
+EC2 -> GDP                                0.2818         0.07       0.9407 
+EC1 -> ln_Inflation                       0.0001         0.65       0.5158 
+EC2 -> ln_Inflation                      -0.0330        -2.90       0.0037 ***
+EC1 -> Labour Cost Index                 -0.1128        -4.07       0.0000 ***
+EC2 -> Labour Cost Index                  7.2425         2.82       0.0049 ***
+EC1 -> Unemployment                      -0.0253        -3.23       0.0013 ***
+EC2 -> Unemployment                       2.1794         3.00       0.0027 ***
+
+SECTION 4: CONTEMPORANEOUS STRUCTURAL IMPACTS (A-MATRIX)
+Immediate Shock Path                              Estimate       t-stat      p-value
+-------------------------------------------------------------------------------------
+GDP shock on ln_Inflation                          -0.0422        -0.20       0.8436 
+GDP shock on Labour Cost Index                     -0.0000        -0.07       0.9468 
+ln_Inflation shock on Labour Cost Index            -0.0039        -0.03       0.9789 
+GDP shock on Unemployment                           0.0050         0.12       0.9061 
+ln_Inflation shock on Unemployment                  0.1756         1.62       0.1051 
+Labour Cost Index shock on Unemployment            -0.0001        -0.30       0.7656 
+
+SECTION 6: BLOCK EXOGENEITY (GRANGER-CAUSALITY WALD TESTS)
+  H0: All other variables do NOT Granger-cause the target variable
+
+Target Variable                  Chi2 / F-stat     df      p-value
+-------------------------------------------------------------------------------------
+GDP                                     6.4606     12       0.8911 
+ln_Inflation                           35.4952     12       0.0004 ***
+Labour Cost Index                      26.7366     12       0.0084 ***
+Unemployment                           19.3144     12       0.0812 *
+
+-------------------------------------------------------------------------------------
+=====================================================================================

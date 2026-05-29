@@ -1,0 +1,31 @@
+                            Unobserved Components Results                            
+=====================================================================================
+Dep. Variable:             Unemployment_Rate   No. Observations:                  288
+Model:                    local linear trend   Log Likelihood                -104.648
+                   + stochastic seasonal(12)   AIC                            223.296
+                                     + AR(1)   BIC                            248.614
+Date:                       Fri, 29 May 2026   HQIC                           233.457
+Time:                               22:15:02                                         
+Sample:                           01-01-2000                                         
+                                - 12-01-2023                                         
+Covariance Type:                         opg                                         
+====================================================================================
+                       coef    std err          z      P>|z|      [0.025      0.975]
+------------------------------------------------------------------------------------
+sigma2.irregular     0.0181      0.009      1.950      0.051   -9.55e-05       0.036
+sigma2.level         0.0690      0.027      2.586      0.010       0.017       0.121
+sigma2.trend      2.448e-11    1.5e-05   1.63e-06      1.000   -2.94e-05    2.94e-05
+sigma2.seasonal      0.0005      0.000      1.459      0.145      -0.000       0.001
+sigma2.ar         6.973e-11      0.034   2.03e-09      1.000      -0.067       0.067
+ar.L1                0.7034   5.19e-12   1.35e+11      0.000       0.703       0.703
+beta.PPI            -0.0122      0.004     -2.930      0.003      -0.020      -0.004
+===================================================================================
+Ljung-Box (L1) (Q):                   0.05   Jarque-Bera (JB):               126.54
+Prob(Q):                              0.83   Prob(JB):                         0.00
+Heteroskedasticity (H):               0.86   Skew:                             0.38
+Prob(H) (two-sided):                  0.48   Kurtosis:                         6.24
+===================================================================================
+
+Warnings:
+[1] Covariance matrix calculated using the outer product of gradients (complex-step).
+[2] Covariance matrix is singular or near-singular, with condition number 6.06e+29. Standard errors may be unstable.

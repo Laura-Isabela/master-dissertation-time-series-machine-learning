@@ -1,0 +1,4 @@
+,Trace Statistic,Crit (95%),Significant
+r <= 0,42.85,29.8,Yes
+r <= 1,19.03,15.49,Yes
+r <= 2,0.77,3.84,No

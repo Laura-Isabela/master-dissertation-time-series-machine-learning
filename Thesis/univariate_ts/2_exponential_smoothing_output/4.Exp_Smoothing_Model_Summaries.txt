@@ -1,0 +1,70 @@
+==================================================
+Model: Holt-Winters (Add)
+==================================================
+                       ExponentialSmoothing Model Results                       
+================================================================================
+Dep. Variable:        Unemployment_Rate   No. Observations:                  288
+Model:             ExponentialSmoothing   SSE                             31.182
+Optimized:                         True   AIC                           -608.262
+Trend:                         Additive   BIC                           -549.655
+Seasonal:                      Additive   AICC                          -605.719
+Seasonal Periods:                    12   Date:                 Fri, 29 May 2026
+Box-Cox:                          False   Time:                         22:18:03
+Box-Cox Coeff.:                    None                                         
+=================================================================================
+                          coeff                 code              optimized      
+---------------------------------------------------------------------------------
+smoothing_level               0.8101828                alpha                 True
+smoothing_trend                0.000000                 beta                 True
+smoothing_seasonal             0.000000                gamma                 True
+initial_level                 7.4996724                  l.0                 True
+initial_trend                -0.0058244                  b.0                 True
+initial_seasons.0             0.3990762                  s.0                 True
+initial_seasons.1             0.4173996                  s.1                 True
+initial_seasons.2             0.3773875                  s.2                 True
+initial_seasons.3            -0.0042861                  s.3                 True
+initial_seasons.4            -0.2776218                  s.4                 True
+initial_seasons.5            -0.2634688                  s.5                 True
+initial_seasons.6            -0.2618160                  s.6                 True
+initial_seasons.7            -0.2726608                  s.7                 True
+initial_seasons.8            -0.3460049                  s.8                 True
+initial_seasons.9            -0.1110126                  s.9                 True
+initial_seasons.10           -0.0093550                 s.10                 True
+initial_seasons.11            0.1714752                 s.11                 True
+---------------------------------------------------------------------------------
+
+==================================================
+Model: Holt-Winters (Mul)
+==================================================
+                       ExponentialSmoothing Model Results                       
+================================================================================
+Dep. Variable:        Unemployment_Rate   No. Observations:                  288
+Model:             ExponentialSmoothing   SSE                             30.718
+Optimized:                         True   AIC                           -612.580
+Trend:                         Additive   BIC                           -553.972
+Seasonal:                Multiplicative   AICC                          -610.037
+Seasonal Periods:                    12   Date:                 Fri, 29 May 2026
+Box-Cox:                          False   Time:                         22:18:03
+Box-Cox Coeff.:                    None                                         
+=================================================================================
+                          coeff                 code              optimized      
+---------------------------------------------------------------------------------
+smoothing_level               0.8137379                alpha                 True
+smoothing_trend                0.000000                 beta                 True
+smoothing_seasonal             0.000000                gamma                 True
+initial_level                 7.6453039                  l.0                 True
+initial_trend                -0.0056738                  b.0                 True
+initial_seasons.0             1.0335973                  s.0                 True
+initial_seasons.1             1.0334735                  s.1                 True
+initial_seasons.2             1.0298724                  s.2                 True
+initial_seasons.3             0.9777412                  s.3                 True
+initial_seasons.4             0.9389218                  s.4                 True
+initial_seasons.5             0.9443404                  s.5                 True
+initial_seasons.6             0.9419757                  s.6                 True
+initial_seasons.7             0.9438116                  s.7                 True
+initial_seasons.8             0.9332727                  s.8                 True
+initial_seasons.9             0.9636468                  s.9                 True
+initial_seasons.10            0.9789909                 s.10                 True
+initial_seasons.11            1.0027810                 s.11                 True
+---------------------------------------------------------------------------------
+

@@ -1,0 +1,40 @@
+TBATS (TRIGONOMETRIC SEASONALITY, BOX-COX, ARMA, TREND) SUMMARY
+===============================================================
+Generated on: 2026-05-29 22:18:24
+
+--- Model Architecture ---
+AIC:                              1019.4170
+Smoothing Level (Alpha):          0.7768
+Smoothing Trend (Beta):           0.0442
+Box-Cox Transformation (Lambda):  None
+ARMA Errors (p, q):               (0, 0)
+Trend Damping Parameter (Phi):    0.8000
+Seasonal Periods:                 [12]
+Seasonal Harmonics:               0
+
+--- Data Split ---
+Training Observations: 288
+Testing Observations:  25
+
+--- Performance Metrics (Original Scale) ---
+Test RMSE: 0.4658
+Test MAE:  0.3556
+Test MAPE: 6.44%
+Test MASE: 1.2903
+
+--- Statistical Diagnostics (Residual Analysis) ---
+Residual Mean:     -0.0058 (Expected ~0.0000)
+Residual Std Dev:  0.3333
+
+Lag   LB p-val   Autocorr?    ARCH p-val   ARCH?     
+-------------------------------------------------------
+12    0.3466     No           0.4372       No        
+24    0.4909     No           0.8029       No        
+36    0.7336     No           0.9670       No        
+48    0.4487     No           0.9683       No        
+
+--- Methodology Note ---
+TBATS models complex time series by automatically combining Box-Cox transformations
+(to stabilize variance), ARMA modeling (for short-term autocorrelation), and
+Trigonometric representations (handling seasonality). The passing residual diagnostics
+confirm that this structure adequately captured the unemployment series' temporal dependencies.
